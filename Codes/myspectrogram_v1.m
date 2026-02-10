@@ -9,8 +9,8 @@
 clc; clear;
 
 %% ================= CONFIG =================
-rootFolder = 'D:\phd works\experiments2\datasets\3\6_dB_pump\pump\id_06\0';
-outRoot    = 'D:\phd works\experiments2\results\pump\6db\id_06\0';
+rootFolder = 'D:\phd works\experiments2\datasets\3\6_dB_pump\pump\id_06\0';  % please put the source folder location here 
+outRoot    = 'D:\phd works\experiments2\results\pump\6db\id_06\0';        % please put the target folder location here 
 
 
 [~, labelFolder] = fileparts(rootFolder);
@@ -272,3 +272,4 @@ function melFB = melFilterBankMatrix(nf,nfft,fs)
         melFB(i,b(i+1)+1:b(i+2)+1) = linspace(1,0,b(i+2)-b(i+1)+1);
     end
 end
+
