@@ -9,11 +9,11 @@ This MATLAB script processes a folder of `.wav` files and automatically generate
 - Machine learning feature pipeline CSV files
 - Selected-column feature CSV files (model-ready)
 
-This pipeline is designed for audio-based classification tasks such as:
-- Pump monitoring
-- Fan fault detection
-- Industrial sound classification
-- Noise robustness experiments (e.g., 6 dB datasets)
+This pipeline is designed for audio-feature extraction in MIMII datasets:
+- Pump 
+- Fan 
+- Valve
+- Slide trails
 
 ---
 
@@ -65,8 +65,8 @@ These contain:
 
 Files:
 ```
-fan_spectrogram_raw_full.csv
-fan_spectrogram_lpf_full.csv
+*datasetname*_spectrogram_raw_full.csv   ---> fan_spectrogram_raw_full.csv
+*datasetname*_spectrogram_lpf_full.csv   ---> fan_spectrogram_lpf_full.csv
 ```
 
 ---
@@ -75,8 +75,8 @@ fan_spectrogram_lpf_full.csv
 
 Files:
 ```
-fan_features_pipeline_raw.csv
-fan_features_pipeline_lpf.csv
+*datasetname*_features_pipeline_raw.csv  ---> fan_features_pipeline_raw.csv
+*datasetname*_features_pipeline_lpf.csv  ---> fan_features_pipeline_lpf.csv
 ```
 
 Columns include:
@@ -95,8 +95,8 @@ Columns include:
 
 Files:
 ```
-fan_features_pipeline_raw_selected.csv
-fan_features_pipeline_lpf_selected.csv
+*datasetname*_features_pipeline_raw_selected.csv ---> fan_features_pipeline_raw_selected.csv
+*datasetname*_features_pipeline_lpf_selected.csv ---> fan_features_pipeline_lpf_selected.csv
 ```
 
 These contain only essential columns for ML modeling.
@@ -187,8 +187,8 @@ dataset/
 results/
 │   ├── spectrograms_raw/
 │   ├── spectrograms_lpf/
-│   ├── fan_features_pipeline_raw.csv
-│   ├── fan_features_pipeline_lpf.csv
+│   ├── pump_features_pipeline_raw.csv
+│   ├── pump_features_pipeline_lpf.csv
 ```
 
 ---
@@ -209,5 +209,5 @@ Specify your preferred license here (MIT / Apache 2.0 / Academic Use).
 
 ## Author
 
-Your Name  
+Nadeeka Kiringoda  
 PhD Research – Audio Signal Processing / Industrial AI
