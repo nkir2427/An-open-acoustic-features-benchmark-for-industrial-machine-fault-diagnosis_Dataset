@@ -133,6 +133,23 @@ outRoot    = 'D:\path\to\output';
 - `outRoot` will be created automatically if it does not exist.
 - Label is automatically inferred from the folder name.
 
+other than above main paths,have to change file names according to the datasets name,
+
+```matlab
+writetable(TspecRaw, fullfile(outRoot,'fan_spectrogram_raw_full.csv'));  %fan need to replace according to the data set name ,example pump data set --> pump_spectrogram_raw_full.csv
+writetable(TspecLPF, fullfile(outRoot,'fan_spectrogram_lpf_full.csv'));  %fan need to replace according to the data set name ,example pump data set --> pump_spectrogram_lpf_full.csv
+
+
+writetable(Traw, fullfile(outRoot,'fan_features_pipeline_raw.csv'));   % fan need to replace according to the data set name ,example pump data set --> pump_features_pipeline_raw.csv 
+writetable(Tlpf, fullfile(outRoot,'fan_features_pipeline_lpf.csv'));   % fan need to replace according to the data set name ,example pump data set --> pump_features_pipeline_lpf.csv 
+
+
+writetable(Traw(:,cols), fullfile(outRoot,'fan_features_pipeline_raw_selected.csv'));     %fan need to replace according to the data set name ,example pump data set --> pump_features_pipeline_raw_selected.csv 
+writetable(Tlpf(:,cols), fullfile(outRoot,'fan_features_pipeline_lpf_selected.csv'));     % fan need to replace according to the data set name ,example pump data set --> pump_features_pipeline_raw_selected.csv 
+
+
+```
+
 ---
 
 ## Parameters (Default)
