@@ -210,8 +210,8 @@ specHeaders = [{'filename','duration','rms','spectral_centroid','spectral_bandwi
 TspecRaw = cell2table(spectroMatrixRaw,'VariableNames',specHeaders);
 TspecLPF = cell2table(spectroMatrixLPF,'VariableNames',specHeaders);
 
-writetable(TspecRaw, fullfile(outRoot,'fan_spectrogram_raw_full.csv'));
-writetable(TspecLPF, fullfile(outRoot,'fan_spectrogram_lpf_full.csv'));
+writetable(TspecRaw, fullfile(outRoot,'fan_spectrogram_raw_full.csv'));  %fan need to replace according to the data set name ,example pump data set --> pump_spectrogram_raw_full.csv
+writetable(TspecLPF, fullfile(outRoot,'fan_spectrogram_lpf_full.csv'));  %fan need to replace according to the data set name ,example pump data set --> pump_spectrogram_lpf_full.csv
 
 % Pipeline feature tables
 Traw = array2table(X_raw,'VariableNames',cellstr(headerPipeline));
@@ -220,8 +220,8 @@ Traw = addvars(Traw,fileCol,durCol,labCol,'Before',1,'NewVariableNames',{'filena
 Tlpf = array2table(X_lpf,'VariableNames',cellstr(headerPipeline));
 Tlpf = addvars(Tlpf,fileCol,durCol,labCol,'Before',1,'NewVariableNames',{'filename','duration','label'});
 
-writetable(Traw, fullfile(outRoot,'fan_features_pipeline_raw.csv'));
-writetable(Tlpf, fullfile(outRoot,'fan_features_pipeline_lpf.csv'));
+writetable(Traw, fullfile(outRoot,'fan_features_pipeline_raw.csv'));   % fan need to replace according to the data set name ,example pump data set --> pump_features_pipeline_raw.csv 
+writetable(Tlpf, fullfile(outRoot,'fan_features_pipeline_lpf.csv'));   % fan need to replace according to the data set name ,example pump data set --> pump_features_pipeline_lpf.csv 
 
 %% ================= NEW: WRITE SELECTED COLUMN CSVs =================
 cols = ["filename","duration","label", ...
@@ -243,8 +243,8 @@ if ~isempty(missingLpf)
     error("LPF pipeline table missing columns: %s", strjoin(missingLpf, ", "));
 end
 
-writetable(Traw(:,cols), fullfile(outRoot,'fan_features_pipeline_raw_selected.csv'));
-writetable(Tlpf(:,cols), fullfile(outRoot,'fan_features_pipeline_lpf_selected.csv'));
+writetable(Traw(:,cols), fullfile(outRoot,'fan_features_pipeline_raw_selected.csv'));     %fan need to replace according to the data set name ,example pump data set --> pump_features_pipeline_raw_selected.csv 
+writetable(Tlpf(:,cols), fullfile(outRoot,'fan_features_pipeline_lpf_selected.csv'));     % fan need to replace according to the data set name ,example pump data set --> pump_features_pipeline_raw_selected.csv 
 
 disp('✅ ALL FILES GENERATED SUCCESSFULLY');
 
@@ -272,4 +272,5 @@ function melFB = melFilterBankMatrix(nf,nfft,fs)
         melFB(i,b(i+1)+1:b(i+2)+1) = linspace(1,0,b(i+2)-b(i+1)+1);
     end
 end
+
 
