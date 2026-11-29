@@ -13,7 +13,7 @@ This pipeline is designed for audio-feature extraction in MIMII datasets:
 - Pump 
 - Fan 
 - Valve
-- Slide trails
+- Slider
 
 ---
 
