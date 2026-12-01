@@ -133,6 +133,6 @@ rootFolder/
 
 ## License
 
-Specify your preferred license here (MIT / Apache 2.0 / Academic Use).
+- **Code:** Released under the **MIT License** (see [`LICENSE`](../../LICENSE)).
 
 ---
