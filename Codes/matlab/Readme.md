@@ -11,7 +11,7 @@
 - **Full feature pipeline CSV files**
 - **Model-ready selected feature CSV files** (164 acoustic features + 3 metadata columns, corresponding to the 96 benchmark CSVs hosted on [Zenodo](https://zenodo.org/records/21483473))
 
-For full dataset counts, physical units, and leakage-prevention guidelines, see the [main README](../../README.md) and [`docs/feature_schema_and_units.csv`](../../docs/feature_schema_and_units.csv).
+For full dataset counts, physical units, and leakage-prevention guidelines, see the [main README](../../README.md) and [`feature_schema_and_units.csv`](../../docs/feature_schema_and_units.csv).
 
 ---
 
@@ -121,6 +121,7 @@ rootFolder/
         ├── 1/          # normal .wav files (or normal/, matching your script)
         └── 0/          # abnormal .wav files (or abnormal/, matching your script)
 
+```
 ---
 
 ## Notes
