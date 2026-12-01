@@ -1,0 +1,97 @@
+machine_type,snr_db,preprocessing,machine_id,filename,normal rows,abnormal_rows,total_rows,missing_values,duplicate_rows
+Fan,- 6db,raw,ID_00,id_00_raw.csv,1011,407,1418,0,0
+Fan,- 6db,raw,ID_02,id_02_raw.csv,1016,359,1375,0,0
+Fan,- 6db,raw,ID_04,id_04_raw.csv,1033,348,1381,0,0
+Fan,- 6db,raw,ID_06,id_06_raw.csv,1015,361,1376,0,0
+Fan,- 6db,lpf,ID_00,id_00_lpf.csv,1011,407,1418,0,0
+Fan,- 6db,lpf,ID_02,id_02_lpf.csv,1016,359,1375,0,0
+Fan,- 6db,lpf,ID_04,id_04_lpf.csv,1033,348,1381,0,0
+Fan,- 6db,lpf,ID_06,id_06_lpf.csv,1015,361,1376,0,0
+Fan,0db,raw,ID_00,id_00_raw.csv,1011,407,1418,0,0
+Fan,0db,raw,ID_02,id_02_raw.csv,1016,359,1375,0,0
+Fan,0db,raw,ID_04,id_04_raw.csv,1033,348,1381,0,0
+Fan,0db,raw,ID_06,id_06_raw.csv,1015,361,1376,0,0
+Fan,0db,lpf,ID_00,id_00_lpf.csv,1011,407,1418,0,0
+Fan,0db,lpf,ID_02,id_02_lpf.csv,1016,359,1375,0,0
+Fan,0db,lpf,ID_04,id_04_lpf.csv,1033,348,1381,0,0
+Fan,0db,lpf,ID_06,id_06_lpf.csv,1015,361,1376,0,0
+Fan,6db,raw,ID_00,id_00_raw.csv,1011,407,1418,0,0
+Fan,6db,raw,ID_02,id_02_raw.csv,1016,359,1375,0,0
+Fan,6db,raw,ID_04,id_04_raw.csv,1033,348,1381,0,0
+Fan,6db,raw,ID_06,id_06_raw.csv,1015,361,1376,0,0
+Fan,6db,lpf,ID_00,id_00_lpf.csv,1011,407,1418,0,0
+Fan,6db,lpf,ID_02,id_02_lpf.csv,1016,359,1375,0,0
+Fan,6db,lpf,ID_04,id_04_lpf.csv,1033,348,1381,0,0
+Fan,6db,lpf,ID_06,id_06_lpf.csv,1015,361,1376,0,0
+Pump,- 6db,raw,ID_00,id_00_raw.csv,1006,143,1149,0,0
+Pump,- 6db,raw,ID_02,id_02_raw.csv,1005,111,1116,0,0
+Pump,- 6db,raw,ID_04,id_04_raw.csv,702,100,802,0,0
+Pump,- 6db,raw,ID_06,id_06_raw.csv,1036,102,1138,0,0
+Pump,- 6db,lpf,ID_00,id_00_lpf.csv,1006,143,1149,0,0
+Pump,- 6db,lpf,ID_02,id_02_lpf.csv,1005,111,1116,0,0
+Pump,- 6db,lpf,ID_04,id_04_lpf.csv,702,100,802,0,0
+Pump,- 6db,lpf,ID_06,id_06_lpf.csv,1036,102,1138,0,0
+Pump,0db,raw,ID_00,id_00_raw.csv,1006,143,1149,0,0
+Pump,0db,raw,ID_02,id_02_raw.csv,1005,111,1116,0,0
+Pump,0db,raw,ID_04,id_04_raw.csv,702,100,802,0,0
+Pump,0db,raw,ID_06,id_06_raw.csv,1036,102,1138,0,0
+Pump,0db,lpf,ID_00,id_00_lpf.csv,1006,143,1149,0,0
+Pump,0db,lpf,ID_02,id_02_lpf.csv,1005,111,1116,0,0
+Pump,0db,lpf,ID_04,id_04_lpf.csv,702,100,802,0,0
+Pump,0db,lpf,ID_06,id_06_lpf.csv,1036,102,1138,0,0
+Pump,6db,raw,ID_00,id_00_raw.csv,1006,143,1149,0,0
+Pump,6db,raw,ID_02,id_02_raw.csv,1005,111,1116,0,0
+Pump,6db,raw,ID_04,id_04_raw.csv,702,100,802,0,0
+Pump,6db,raw,ID_06,id_06_raw.csv,1036,102,1138,0,0
+Pump,6db,lpf,ID_00,id_00_lpf.csv,1006,143,1149,0,0
+Pump,6db,lpf,ID_02,id_02_lpf.csv,1005,111,1116,0,0
+Pump,6db,lpf,ID_04,id_04_lpf.csv,702,100,802,0,0
+Pump,6db,lpf,ID_06,id_06_lpf.csv,1036,102,1138,0,0
+slider,- 6db,raw,ID_00,id_00_raw.csv,1068,356,1424,0,0
+slider,- 6db,raw,ID_02,id_02_raw.csv,1068,267,1335,0,0
+slider,- 6db,raw,ID_04,id_04_raw.csv,534,178,712,0,0
+slider,- 6db,raw,ID_06,id_06_raw.csv,534,89,623,0,0
+slider,- 6db,lpf,ID_00,id_00_lpf.csv,1068,356,1424,0,0
+slider,- 6db,lpf,ID_02,id_02_lpf.csv,1068,267,1335,0,0
+slider,- 6db,lpf,ID_04,id_04_lpf.csv,534,178,712,0,0
+slider,- 6db,lpf,ID_06,id_06_lpf.csv,534,89,623,0,0
+slider,0db,raw,ID_00,id_00_raw.csv,1068,356,1424,0,0
+slider,0db,raw,ID_02,id_02_raw.csv,1068,267,1335,0,0
+slider,0db,raw,ID_04,id_04_raw.csv,534,178,712,0,0
+slider,0db,raw,ID_06,id_06_raw.csv,534,89,623,0,0
+slider,0db,lpf,ID_00,id_00_lpf.csv,1068,356,1424,0,0
+slider,0db,lpf,ID_02,id_02_lpf.csv,1068,267,1335,0,0
+slider,0db,lpf,ID_04,id_04_lpf.csv,534,178,712,0,0
+slider,0db,lpf,ID_06,id_06_lpf.csv,534,89,623,0,0
+slider,6db,raw,ID_00,id_00_raw.csv,1068,356,1424,0,0
+slider,6db,raw,ID_02,id_02_raw.csv,1068,267,1335,0,0
+slider,6db,raw,ID_04,id_04_raw.csv,534,178,712,0,0
+slider,6db,raw,ID_06,id_06_raw.csv,534,89,623,0,0
+slider,6db,lpf,ID_00,id_00_lpf.csv,1068,356,1424,0,0
+slider,6db,lpf,ID_02,id_02_lpf.csv,1068,267,1335,0,0
+slider,6db,lpf,ID_04,id_04_lpf.csv,534,178,712,0,0
+slider,6db,lpf,ID_06,id_06_lpf.csv,534,89,623,0,0
+valve,- 6db,raw,ID_00,id_00_raw.csv,991,119,1110,0,0
+valve,- 6db,raw,ID_02,id_02_raw.csv,708,120,828,0,0
+valve,- 6db,raw,ID_04,id_04_raw.csv,1000,120,1120,0,0
+valve,- 6db,raw,ID_06,id_06_raw.csv,992,120,1112,0,0
+valve,- 6db,lpf,ID_00,id_00_lpf.csv,991,119,1110,0,0
+valve,- 6db,lpf,ID_02,id_02_lpf.csv,708,120,828,0,0
+valve,- 6db,lpf,ID_04,id_04_lpf.csv,1000,120,1120,0,0
+valve,- 6db,lpf,ID_06,id_06_lpf.csv,992,120,1112,0,0
+valve,0db,raw,ID_00,id_00_raw.csv,991,119,1110,0,0
+valve,0db,raw,ID_02,id_02_raw.csv,708,120,828,0,0
+valve,0db,raw,ID_04,id_04_raw.csv,1000,120,1120,0,0
+valve,0db,raw,ID_06,id_06_raw.csv,992,120,1112,0,0
+valve,0db,lpf,ID_00,id_00_lpf.csv,991,119,1110,0,0
+valve,0db,lpf,ID_02,id_02_lpf.csv,708,120,828,0,0
+valve,0db,lpf,ID_04,id_04_lpf.csv,1000,120,1120,0,0
+valve,0db,lpf,ID_06,id_06_lpf.csv,992,120,1112,0,0
+valve,6db,raw,ID_00,id_00_raw.csv,991,119,1110,0,0
+valve,6db,raw,ID_02,id_02_raw.csv,708,120,828,0,0
+valve,6db,raw,ID_04,id_04_raw.csv,1000,120,1120,0,0
+valve,6db,raw,ID_06,id_06_raw.csv,992,120,1112,0,0
+valve,6db,lpf,ID_00,id_00_lpf.csv,991,119,1110,0,0
+valve,6db,lpf,ID_02,id_02_lpf.csv,708,120,828,0,0
+valve,6db,lpf,ID_04,id_04_lpf.csv,1000,120,1120,0,0
+valve,6db,lpf,ID_06,id_06_lpf.csv,992,120,1112,0,0

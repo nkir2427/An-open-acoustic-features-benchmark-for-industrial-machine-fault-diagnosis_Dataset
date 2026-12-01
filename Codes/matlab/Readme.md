@@ -1,105 +1,37 @@
-# Audio Spectrogram & Feature Extraction Pipeline (RAW + LPF)
+# MATLAB Feature Extraction Pipeline (`extract_acoustic_features.m`)
 
 ## Overview
 
-This MATLAB script processes a folder of `.wav` files and automatically generates:
+## Overview
 
-- Spectrogram images (RAW and Low-Pass Filtered versions)
-- Full flattened spectrogram CSV files
-- Machine learning feature pipeline CSV files
-- Selected-column feature CSV files (model-ready)
+`extract_acoustic_features.m` processes folders of `.wav` recordings from the [MIMII Dataset v1.0](https://zenodo.org/records/3384388) (`fan`, `pump`, `slider`, `valve`) and generates:
 
-This pipeline is designed for audio-feature extraction in MIMII datasets:
-- Pump 
-- Fan 
-- Valve
-- Slider
+- **Spectrogram images** (Raw and 4 kHz Low-Pass Filtered)
+- **Full flattened spectrogram CSV files**
+- **Full feature pipeline CSV files**
+- **Model-ready selected feature CSV files** (164 acoustic features + 3 metadata columns, corresponding to the 96 benchmark CSVs hosted on [Zenodo](https://zenodo.org/records/21483473))
+
+For full dataset counts, physical units, and leakage-prevention guidelines, see the [main README](../../README.md) and [`docs/feature_schema_and_units.csv`](../../docs/feature_schema_and_units.csv).
 
 ---
 
-## Features Extracted
+## Requirements
 
-For each WAV file, the script computes:
-
-### Time-Domain Features
-- RMS (mean, std)
-- Zero Crossing Rate (mean, std)
-
-### Spectral Features
-- Spectral Centroid (mean, std)
-- Spectral Bandwidth (mean, std)
-- Spectral Rolloff (mean, std)
-
-### MFCC Features
-- 13 MFCC coefficients
-- Mean and variance of each coefficient
-
-### Log-Mel Features
-- 64 Mel bands
-- Mean and standard deviation per band
-
+- **MATLAB R2024b** (or compatible release)
+- **Signal Processing Toolbox**
+- **Audio Toolbox** (for `melSpectrogram`)
 ---
 
 ## Outputs Generated
 
-### 1️⃣ Spectrogram Images
-Saved in:
-```
-spectrograms_raw/
-spectrograms_lpf/
-```
+Running `extract_acoustic_features.m` creates four sets of outputs in `outRoot`:
 
-Format:
-```
-####_<filename>_spec_raw.png
-####_<filename>_spec_lpf.png
-```
+- **Spectrogram PNGs** (`spectrograms_raw/`, `spectrograms_lpf/`): Visual previews (`####_<filename>_spec_{raw|lpf}.png`).
+- **Full Spectrogram CSVs** (`<machine>_spectrogram_{raw|lpf}_full.csv`): Flattened spectrogram bins *(large intermediate files, not hosted on Zenodo)*.
+- **Full Pipeline CSVs** (`<machine>_features_pipeline_{raw|lpf}.csv`): Unfiltered feature tables.
+- **Selected Feature CSVs** (`<machine>_features_pipeline_{raw|lpf}_selected.csv`): **Model-ready 167-column benchmark files** (the 96 CSVs hosted on Zenodo).
 
 ---
-
-### 2️⃣ Full Spectrogram CSV Files
-
-These contain:
-- Metadata columns
-- All spectrogram bins flattened into a single row
-
-Files:
-```
-*datasetname*_spectrogram_raw_full.csv   ---> fan_spectrogram_raw_full.csv
-*datasetname*_spectrogram_lpf_full.csv   ---> fan_spectrogram_lpf_full.csv
-```
-
----
-
-### 3️⃣ Feature Pipeline CSV Files (Full Feature Set)
-
-Files:
-```
-*datasetname*_features_pipeline_raw.csv  ---> fan_features_pipeline_raw.csv
-*datasetname*_features_pipeline_lpf.csv  ---> fan_features_pipeline_lpf.csv
-```
-
-Columns include:
-- filename
-- duration
-- label
-- RMS stats
-- ZCR stats
-- Spectral stats
-- MFCC mean/variance
-- Log-mel mean/std
-
----
-
-### 4️⃣ Selected Feature CSV Files (Model-Ready)
-
-Files:
-```
-*datasetname*_features_pipeline_raw_selected.csv ---> fan_features_pipeline_raw_selected.csv
-*datasetname*_features_pipeline_lpf_selected.csv ---> fan_features_pipeline_lpf_selected.csv
-```
-
-These contain only essential columns for ML modeling.
 
 ---
 
@@ -165,17 +97,6 @@ writetable(Tlpf(:,cols), fullfile(outRoot,'fan_features_pipeline_lpf_selected.cs
 
 ---
 
-## Requirements
-
-MATLAB toolboxes required:
-
-- Signal Processing Toolbox
-- Audio Toolbox (for `melSpectrogram`)
-
-If `melSpectrogram` is unavailable, replace it with a custom implementation.
-
----
-
 ## Running the Script
 
 1. Open MATLAB
@@ -189,32 +110,24 @@ If successful, you will see:
 ```
 
 ---
+## Expected Input Directory Structure
 
-## Directory Structure Example
+`extract_acoustic_features.m` infers the binary label (`1` = normal, `0` = abnormal) from the subfolder name:
 
-```
-dataset/
-│
-├── pump/
-│   ├── id_06/
-│   │   ├── 0/
-│   │   │   ├── file1.wav
-│   │   │   ├── file2.wav
-│
-results/
-│   ├── spectrograms_raw/
-│   ├── spectrograms_lpf/
-│   ├── pump_features_pipeline_raw.csv
-│   ├── pump_features_pipeline_lpf.csv
-```
+```text
+rootFolder/
+└── pump/
+    └── id_06/
+        ├── 1/          # normal .wav files (or normal/, matching your script)
+        └── 0/          # abnormal .wav files (or abnormal/, matching your script)
 
 ---
 
 ## Notes
 
-- The script handles varying sampling rates automatically.
-- Full spectrogram CSV files can be very large.
-- Use the selected feature CSVs for machine learning experiments.
+- **Sampling rate:** MIMII v1.0 recordings are sampled at 16 kHz. If adapting `extract_acoustic_features.m` to audio with a different sampling rate, update `'SampleRate'` in the LPF `designfilt` call.
+- **File size:** Full flattened spectrogram CSVs (`*_spectrogram_*_full.csv`) are very large and are not hosted on Zenodo.
+- **Modeling:** Use the selected feature CSVs (`*_features_pipeline_*_selected.csv`) for machine learning experiments—these correspond to the 96 benchmark files on Zenodo.
 
 ---
 
@@ -223,8 +136,3 @@ results/
 Specify your preferred license here (MIT / Apache 2.0 / Academic Use).
 
 ---
-
-## Author
-
-Nadeeka Kiringoda  
-PhD Research – Audio Signal Processing / Industrial AI
