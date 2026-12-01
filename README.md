@@ -22,9 +22,9 @@ This repository contains the MATLAB R2024b processing script (`extract_acoustic_
   - **18,019** unique source recordings (`14,719` normal, `3,300` abnormal)
   - **54,057** SNR-specific variants (`18,019 × 3` SNR levels)
   - **108,114** total tabular rows (`54,057 × 2` Raw and LPF variants) across **96 CSV files** (24 per machine)
-*-* **Schema:** 164 acoustic feature columns + 3 metadata columns (`filename`, `duration`, `label`). See [`docs/feature_schema_and_units.csv`](docs/feature_schema_and_units.csv) for all column definitions and units.
+*-* **Schema:** 164 acoustic feature columns + 3 metadata columns (`filename`, `duration`, `label`). See [`feature_schema_and_units.csv`](docs/feature_schema_and_units.csv) for all column definitions and units.
 *-* **Class encoding:** `1` = normal, `0` = abnormal. *(Users adopting an anomaly-positive convention can invert the binary label prior to modeling.)*
-* **Integrity verification:** All 96 CSV files were programmatically verified to contain **0 missing (`NaN`/`Inf`) values** and **0 exact duplicate rows** within any file. Per-file row counts, checks, and SHA-256 checksums are listed in [`docs/file_inventory.csv`](metadata/file_inventory.xlsx) and on Zenodo.
+* **Integrity verification:** All 96 CSV files were programmatically verified to contain **0 missing (`NaN`/`Inf`) values** and **0 exact duplicate rows** within any file. Per-file row counts, checks, and SHA-256 checksums are listed in [`file_inventory.csv`](docs/file_inventory.xlsx) and on Zenodo.
 
 
 ---
@@ -102,7 +102,7 @@ Each CSV file contains **3 metadata columns** and **164 acoustic features**:
 - **MFCCs** (26 — 13 coefficients, `mean`, `var`): dimensionless logarithmic cepstral units (`ln`)
 - **Log-Mel descriptors** (128 — 64 Mel bands, `mean`, `std`): dimensionless logarithmic spectral units (`log10`)
 
-For the complete per-column data dictionary, see [`docs/feature_schema_and_units.csv`](docs/feature_schema_and_units.csv).
+For the complete per-column data dictionary, see [`feature_schema_and_units.csv`](docs/feature_schema_and_units.csv).
 
 
 ---
@@ -137,7 +137,7 @@ sha256sum -c checksums.sha256
 ### 3. Regenerate the Dataset from Source MIMII Audio
 
 1. Download the 12 MIMII `.zip` archives from [Zenodo (`10.5281/zenodo.3384388`)](https://zenodo.org/records/3384388) and extract them.
-2. Open `Codes/myspectrogram_v1.m` in **MATLAB R2024b** (Signal Processing Toolbox & Audio Toolbox required).
+2. Open `Codes/extract_acoustic_features.m` in **MATLAB R2024b** (Signal Processing Toolbox & Audio Toolbox required).
 3. Update the input/output directory paths at the top of `codes/matlab/extract_acoustic_features.m` and run the script.
 
 ---
