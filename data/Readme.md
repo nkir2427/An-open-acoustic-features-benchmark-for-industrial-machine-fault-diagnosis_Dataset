@@ -20,7 +20,7 @@ Each CSV file contains `filename`, `duration` (s), `label` (`1` = normal, `0` = 
 - **Cepstral:** 13 MFCCs (`mean`, `var` — dimensionless).
 - **Time-frequency:** 64 Log-Mel spectrogram bands (`mean`, `std` — log-power / dB).
 
-Full column definitions and units are listed in [`docs/feature_schema_and_units.csv`](docs/feature_schema_and_units.csv).
+Full column definitions and units are listed in [`docs/feature_schema_and_units.csv`]([docs/feature_schema_and_units.csv](https://github.com/nkir2427/An-open-acoustic-features-benchmark-for-industrial-machine-fault-diagnosis_Dataset/blob/main/docs/feature_schema_and_units.csv)).
 
 ### Integrity Verification & Checksums
 All 96 CSV files were programmatically verified to contain **0 missing (`NaN`/`Inf`) values** and **0 exact duplicate rows** within any file (distinct from the 6 intentionally related SNR/preprocessing variants of each source recording). Per-file row counts, integrity checks, and **SHA-256 checksums** are provided in [`metadata/file_inventory.csv`](metadata/file_inventory.csv) and on Zenodo.
