@@ -1,0 +1,168 @@
+column_name,feature_family,statistic,unit,description,sample
+filename,Metadata,None,String,"Original MIMII .wav filename (e.g., 00000000.wav)",00000000.wav
+duration,Metadata,None,Seconds (s),Total duration of the audio recording,10
+label,Metadata,None,"Binary (1=normal, 0=abnormal)",Machine health condition label,0.004663387
+rms_mean,Time-Domain (RMS),Mean,Linear normalized amplitude,Mean Root Mean Square energy across frames,0.000987702
+rms_std,Time-Domain (RMS),Std,Linear normalized amplitude,Standard deviation of Root Mean Square energy across frames,0.046062763
+zcr_mean,Time-Domain (ZCR),Mean,Dimensionless (rate),Mean Zero-Crossing Rate across frames,0.007131643
+zcr_std,Time-Domain (ZCR),Std,Dimensionless (rate),Standard deviation of Zero-Crossing Rate across frames,1013.865774
+spectral_centroid_mean,Spectral,Mean,Hz,Mean center of mass of the power spectrum,184.5644273
+spectral_centroid_std,Spectral,Std,Hz,Standard deviation of the spectral centroid,989.5354963
+spectral_bandwidth_mean,Spectral,Mean,Hz,Mean spectral spread around the centroid,80.35805086
+spectral_bandwidth_std,Spectral,Std,Hz,Standard deviation of the spectral bandwidth,1917.453778
+spectral_rolloff_mean,Spectral,Mean,Hz,Mean frequency below which the roll-off energy threshold lies,392.2878917
+spectral_rolloff_std,Spectral,Std,Hz,Standard deviation of the spectral roll-off frequency,-35.48023008
+mfcc_1_mean,MFCC,Mean,Dimensionless,Mean of Mel-Frequency Cepstral Coefficient 1,12.06611794
+mfcc_2_mean,MFCC,Mean,Dimensionless,Mean of Mel-Frequency Cepstral Coefficient 2,-13.68103656
+mfcc_3_mean,MFCC,Mean,Dimensionless,Mean of Mel-Frequency Cepstral Coefficient 3,5.62800014
+mfcc_4_mean,MFCC,Mean,Dimensionless,Mean of Mel-Frequency Cepstral Coefficient 4,-6.574554563
+mfcc_5_mean,MFCC,Mean,Dimensionless,Mean of Mel-Frequency Cepstral Coefficient 5,1.817907648
+mfcc_6_mean,MFCC,Mean,Dimensionless,Mean of Mel-Frequency Cepstral Coefficient 6,1.018260747
+mfcc_7_mean,MFCC,Mean,Dimensionless,Mean of Mel-Frequency Cepstral Coefficient 7,-1.255615175
+mfcc_8_mean,MFCC,Mean,Dimensionless,Mean of Mel-Frequency Cepstral Coefficient 8,2.658835993
+mfcc_9_mean,MFCC,Mean,Dimensionless,Mean of Mel-Frequency Cepstral Coefficient 9,-2.255117941
+mfcc_10_mean,MFCC,Mean,Dimensionless,Mean of Mel-Frequency Cepstral Coefficient 10,-0.101420108
+mfcc_11_mean,MFCC,Mean,Dimensionless,Mean of Mel-Frequency Cepstral Coefficient 11,-0.968853111
+mfcc_12_mean,MFCC,Mean,Dimensionless,Mean of Mel-Frequency Cepstral Coefficient 12,-0.093957471
+mfcc_13_mean,MFCC,Mean,Dimensionless,Mean of Mel-Frequency Cepstral Coefficient 13,9.893350898
+mfcc_1_var,MFCC,Variance,Dimensionless,Variance of Mel-Frequency Cepstral Coefficient 1,4.762500841
+mfcc_2_var,MFCC,Variance,Dimensionless,Variance of Mel-Frequency Cepstral Coefficient 2,4.126117977
+mfcc_3_var,MFCC,Variance,Dimensionless,Variance of Mel-Frequency Cepstral Coefficient 3,2.708053
+mfcc_4_var,MFCC,Variance,Dimensionless,Variance of Mel-Frequency Cepstral Coefficient 4,1.661548318
+mfcc_5_var,MFCC,Variance,Dimensionless,Variance of Mel-Frequency Cepstral Coefficient 5,1.161104052
+mfcc_6_var,MFCC,Variance,Dimensionless,Variance of Mel-Frequency Cepstral Coefficient 6,0.780364258
+mfcc_7_var,MFCC,Variance,Dimensionless,Variance of Mel-Frequency Cepstral Coefficient 7,0.421982512
+mfcc_8_var,MFCC,Variance,Dimensionless,Variance of Mel-Frequency Cepstral Coefficient 8,0.211531997
+mfcc_9_var,MFCC,Variance,Dimensionless,Variance of Mel-Frequency Cepstral Coefficient 9,0.319344169
+mfcc_10_var,MFCC,Variance,Dimensionless,Variance of Mel-Frequency Cepstral Coefficient 10,0.352811069
+mfcc_11_var,MFCC,Variance,Dimensionless,Variance of Mel-Frequency Cepstral Coefficient 11,0.221682477
+mfcc_12_var,MFCC,Variance,Dimensionless,Variance of Mel-Frequency Cepstral Coefficient 12,0.166689181
+mfcc_13_var,MFCC,Variance,Dimensionless,Variance of Mel-Frequency Cepstral Coefficient 13,-7.964495652
+logmel_1_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 1,-7.558247016
+logmel_2_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 2,-7.572538472
+logmel_3_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 3,-7.346147453
+logmel_4_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 4,-7.234651446
+logmel_5_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 5,-7.514887006
+logmel_6_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 6,-7.934348298
+logmel_7_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 7,-8.295343986
+logmel_8_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 8,-7.982647521
+logmel_9_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 9,-8.163623927
+logmel_10_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 10,-8.063040763
+logmel_11_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 11,-8.026725683
+logmel_12_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 12,-8.034440038
+logmel_13_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 13,-7.738306921
+logmel_14_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 14,-8.480024185
+logmel_15_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 15,-8.231608815
+logmel_16_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 16,-8.571423212
+logmel_17_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 17,-8.540901352
+logmel_18_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 18,-7.098303285
+logmel_19_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 19,-6.947013551
+logmel_20_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 20,-8.528467669
+logmel_21_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 21,-8.570317003
+logmel_22_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 22,-8.691105077
+logmel_23_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 23,-8.995315695
+logmel_24_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 24,-8.720921161
+logmel_25_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 25,-8.602934126
+logmel_26_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 26,-9.073820572
+logmel_27_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 27,-9.030685134
+logmel_28_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 28,-9.190639755
+logmel_29_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 29,-8.796766654
+logmel_30_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 30,-8.675409866
+logmel_31_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 31,-9.421292092
+logmel_32_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 32,-9.300059636
+logmel_33_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 33,-9.412786791
+logmel_34_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 34,-9.506188547
+logmel_35_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 35,-9.659728832
+logmel_36_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 36,-9.775373247
+logmel_37_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 37,-9.764411152
+logmel_38_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 38,-9.775457013
+logmel_39_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 39,-9.831110638
+logmel_40_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 40,-9.697634468
+logmel_41_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 41,-9.84167628
+logmel_42_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 42,-9.961356238
+logmel_43_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 43,-10.02717759
+logmel_44_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 44,-10.05759766
+logmel_45_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 45,-10.06511616
+logmel_46_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 46,-10.01420879
+logmel_47_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 47,-10.05044093
+logmel_48_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 48,-10.11904752
+logmel_49_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 49,-10.64076255
+logmel_50_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 50,-11.70484069
+logmel_51_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 51,-12.71119066
+logmel_52_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 52,-13.64143764
+logmel_53_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 53,-14.62989958
+logmel_54_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 54,-15.27123105
+logmel_55_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 55,-15.51331436
+logmel_56_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 56,-15.58157846
+logmel_57_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 57,-15.63123756
+logmel_58_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 58,-15.65247705
+logmel_59_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 59,-15.65348162
+logmel_60_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 60,-15.65355847
+logmel_61_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 61,-15.65355973
+logmel_62_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 62,-15.65355976
+logmel_63_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 63,-15.65355977
+logmel_64_mean,Log-Mel,Mean,Log-power / dB,Mean energy of Log-Mel spectrogram band 64,0.387113922
+logmel_1_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 1,0.343162124
+logmel_2_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 2,0.306853567
+logmel_3_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 3,0.336124051
+logmel_4_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 4,0.301857519
+logmel_5_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 5,0.272197117
+logmel_6_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 6,0.308778072
+logmel_7_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 7,0.298123018
+logmel_8_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 8,0.266667076
+logmel_9_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 9,0.281545639
+logmel_10_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 10,0.350360304
+logmel_11_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 11,0.347077679
+logmel_12_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 12,0.254725818
+logmel_13_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 13,0.328471443
+logmel_14_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 14,0.284823315
+logmel_15_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 15,0.376378007
+logmel_16_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 16,0.315043622
+logmel_17_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 17,0.371684138
+logmel_18_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 18,0.395305544
+logmel_19_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 19,0.420317601
+logmel_20_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 20,0.253584187
+logmel_21_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 21,0.240462099
+logmel_22_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 22,0.354823204
+logmel_23_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 23,0.461887105
+logmel_24_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 24,0.378808141
+logmel_25_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 25,0.395423655
+logmel_26_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 26,0.441745088
+logmel_27_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 27,0.546180023
+logmel_28_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 28,0.385149807
+logmel_29_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 29,0.424476608
+logmel_30_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 30,0.457180453
+logmel_31_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 31,0.517878381
+logmel_32_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 32,0.440784949
+logmel_33_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 33,0.408627926
+logmel_34_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 34,0.32911951
+logmel_35_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 35,0.446869991
+logmel_36_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 36,0.37462129
+logmel_37_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 37,0.259910226
+logmel_38_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 38,0.377003026
+logmel_39_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 39,0.460918445
+logmel_40_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 40,0.409932992
+logmel_41_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 41,0.48690855
+logmel_42_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 42,0.525876857
+logmel_43_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 43,0.502840109
+logmel_44_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 44,0.443694081
+logmel_45_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 45,0.435734411
+logmel_46_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 46,0.443154552
+logmel_47_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 47,0.436232629
+logmel_48_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 48,0.550115765
+logmel_49_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 49,0.552051405
+logmel_50_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 50,0.537866015
+logmel_51_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 51,0.439526134
+logmel_52_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 52,0.453248334
+logmel_53_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 53,0.544439843
+logmel_54_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 54,0.50011117
+logmel_55_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 55,0.34439472
+logmel_56_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 56,0.262688506
+logmel_57_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 57,0.101132884
+logmel_58_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 58,0.005451669
+logmel_59_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 59,0.000428593
+logmel_60_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 60,5.97E-06
+logmel_61_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 61,1.03E-07
+logmel_62_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 62,1.53E-08
+logmel_63_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 63,1.12E-08
+logmel_64_std,Log-Mel,Std,Log-power / dB,Standard deviation of energy in Log-Mel spectrogram band 64,1
