@@ -24,7 +24,7 @@ This repository contains the MATLAB R2024b processing script (`extract_acoustic_
   - **108,114** total tabular rows (`54,057 × 2` Raw and LPF variants) across **96 CSV files** (24 per machine)
 *-* **Schema:** 164 acoustic feature columns + 3 metadata columns (`filename`, `duration`, `label`). See [`feature_schema_and_units.csv`](docs/feature_schema_and_units.csv) for all column definitions and units.
 *-* **Class encoding:** `1` = normal, `0` = abnormal. *(Users adopting an anomaly-positive convention can invert the binary label prior to modeling.)*
-* **Integrity verification:** All 96 CSV files were programmatically verified to contain **0 missing (`NaN`/`Inf`) values** and **0 exact duplicate rows** within any file. Per-file row counts, checks, and SHA-256 checksums are listed in [`file_inventory.csv`](docs/file_inventory.xlsx) and on Zenodo.
+* **Integrity verification:** All 96 CSV files were programmatically verified to contain **0 missing (`NaN`/`Inf`) values** and **0 exact duplicate rows** within any file. Per-file row counts, checks, and SHA-256 checksums are listed in [`file_inventory.csv`](docs/file_inventory.csv) and on Zenodo.
 
 
 ---
@@ -61,7 +61,7 @@ An-open-acoustic-features-benchmark-for-industrial-machine-fault-diagnosis_Datas
 
 The repository includes the notebooks, lightweight sample data, and summary outputs used to verify dataset integrity and reproduce the Technical Validation analyses reported in the manuscript:
 
-- **`codes/python/`**: Jupyter notebooks for missing-value/duplicate verification, Pearson correlation diagnostics, and feature-importance sanity checks (MDI and PFI) across all three noise levels (`-6 dB`, `0 dB`, and `6 dB`), along with environment setup instructions in [`codes/python/README.md`](codes/python/README.md).
+- **`codes/python/`**: Jupyter notebooks for missing-value/duplicate verification, Pearson correlation diagnostics, and feature-importance sanity checks (MDI and PFI) across all three noise levels (`-6 dB`, `0 dB`, and `6 dB`), along with environment setup instructions in [`codes/python/README.md`](codes/python/Readme.md).
 - **`data/sample_data/`**: Lightweight sample CSVs for quick testing and demonstration. *(All 96 full feature CSV files are hosted permanently on [Zenodo](https://zenodo.org/records/21483473).)*
 - **`results/`**: Generated validation plots and summary outputs organized into:
   - `results/Feature_importances_using_permutation/` (PFI results)
