@@ -16,5 +16,6 @@ For full dataset details, feature units, and licensing, see the [main README](..
 
 1. **Download the dataset:** Download the 96 feature CSV files from [Zenodo (`10.5281/zenodo.21483473`)](https://zenodo.org/records/21483473) (or use the lightweight test files in `../../data/sample_data/`).
 2. **Install dependencies:**
+
    ```bash
    pip install pandas numpy scikit-learn matplotlib jupyter
