@@ -38,16 +38,16 @@ An-open-acoustic-features-benchmark-for-industrial-machine-fault-diagnosis_Datas
 ├── README.md                                       # Documentation, parameters, and usage instructions
 ├── codes/
 │   ├── matlab/
-│   │   ├── ├──extract_acoustic_features.m                      # MATLAB R2024b script for preprocessing, LPF, and 164-feature extraction
+│   │   ├── ├──extract_acoustic_features.m          # MATLAB R2024b script for preprocessing, LPF, and 164-feature extraction
 │   │   └── README.md                               # MATLAB requirements and execution instructions
 │   └── python/
-│       ├── mdi_pfi_analysis_mimii_data_-6db.ipynb  # MDI & PFI validation (-6 dB)
-│       ├── mdi_pfi_analysis_mimii_data_0db.ipynb   # MDI & PFI validation (0 dB)
-│       ├── mdi_pfi_analysis_mimii_data_6db.ipynb   # MDI & PFI validation (6 dB)
+│       ├── data_validation/                         
+│       ├── technical_validation/                    
 │       └── README.md                               # Python environment and notebook instructions
 ├── data/
 │   └── sample_data/                                # Lightweight sample CSVs ()
 ├── docs/
+│   ├──data_validation_docs/                         
 │   ├── feature_schema_and_units.csv                # Full 167-column schema and physical units
 │   └── file_inventory.csv                          # 96-file row counts, integrity checks
 └── results/
