@@ -11,7 +11,7 @@ This directory contains the Jupyter notebooks used to conduct the Technical Vali
 
 The MDI and PFI implementations are adapted from the [scikit-learn forest importances protocol](https://scikit-learn.org/stable/auto_examples/ensemble/plot_forest_importances.html).
 
-For full dataset details, feature units, and licensing, see the  [main README](../../README.md)
+For full dataset details, feature units, and licensing, see the  [main README](../../../README.md)
 
 ## Notebooks
 
