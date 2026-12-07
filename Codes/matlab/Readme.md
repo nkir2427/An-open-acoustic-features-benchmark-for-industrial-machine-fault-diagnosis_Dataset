@@ -9,7 +9,7 @@
 - **Spectrogram images** (Raw and 4 kHz Low-Pass Filtered)
 - **Full flattened spectrogram CSV files**
 - **Full feature pipeline CSV files**
-- **Model-ready selected feature CSV files** (164 acoustic features + 3 metadata columns, corresponding to the 96 benchmark CSVs hosted on [Zenodo](https://zenodo.org/records/21483473))
+- **Model-ready selected feature CSV files** (164 acoustic features + 3 metadata columns, corresponding to the 96 benchmark CSVs hosted on [Zenodo](https://zenodo.org/records/24686698))
 
 For full dataset counts, physical units, and leakage-prevention guidelines, see the [main README](../../README.md) and [`feature_schema_and_units.csv`](../../docs/feature_schema_and_units.csv).
 
