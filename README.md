@@ -61,7 +61,7 @@ An-open-acoustic-features-benchmark-for-industrial-machine-fault-diagnosis_Datas
 
 The repository includes the notebooks, lightweight sample data, and summary outputs used to verify dataset integrity and reproduce the Technical Validation analyses reported in the manuscript:
 
-- **`codes/python/`**: Jupyter notebooks for missing-value/duplicate verification, Pearson correlation diagnostics, and feature-importance sanity checks (MDI and PFI) across all three noise levels (`-6 dB`, `0 dB`, and `6 dB`), along with environment setup instructions in [`codes/python/README.md`](codes/python/technical_validation/Readme.md).
+- **`codes/python/`**: Jupyter notebooks for missing-value/duplicate verification, Pearson correlation diagnostics, and feature-importance sanity checks (MDI and PFI) across all three noise levels (`-6 dB`, `0 dB`, and `6 dB`), along with environment setup instructions in [`Codes/python/technical_validation/README.md`](Codes/python/technical_validation/Readme.md).
 - **`data/sample_data/`**: Lightweight sample CSVs for quick testing and demonstration. *(All 96 full feature CSV files are hosted permanently on [Zenodo](https://zenodo.org/records/24686698).)*
 - **`results/`**: Generated validation plots and summary outputs organized into:
   - `results/Feature_importances_using_permutation/` (PFI results)
