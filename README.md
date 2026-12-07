@@ -24,7 +24,7 @@ This repository contains the MATLAB R2024b processing script (`extract_acoustic_
   - **108,114** total tabular rows (`54,057 × 2` Raw and LPF variants) across **96 CSV files** (24 per machine)
 *-* **Schema:** 164 acoustic feature columns + 3 metadata columns (`filename`, `duration`, `label`). See [`feature_schema_and_units.csv`](docs/feature_schema_and_units.csv) for all column definitions and units.
 *-* **Class encoding:** `1` = normal, `0` = abnormal. *(Users adopting an anomaly-positive convention can invert the binary label prior to modeling.)*
-* **Integrity verification:** All 96 CSV files were programmatically verified to contain **0 missing (`NaN`/`Inf`) values** and **0 exact duplicate rows** within any file. Per-file row counts, checks, and SHA-256 checksums are listed in [`file_inventory.csv`](docs/file_inventory.csv) and on Zenodo.
+* **Integrity verification:** All 96 CSV files were programmatically verified to contain **0 missing (`NaN`/`Inf`) values** and **0 exact duplicate rows** within any file. Per-file row counts, checks, and SHA-256 checksums are listed in [`file_inventory.csv`](data_validation_results/file_inventory.csv) and on Zenodo.
 
 
 ---
