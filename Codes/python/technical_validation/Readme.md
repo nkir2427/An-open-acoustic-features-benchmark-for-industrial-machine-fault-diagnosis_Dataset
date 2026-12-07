@@ -11,7 +11,7 @@ This directory contains the Jupyter notebooks used to conduct the Technical Vali
 
 The MDI and PFI implementations are adapted from the [scikit-learn forest importances protocol](https://scikit-learn.org/stable/auto_examples/ensemble/plot_forest_importances.html).
 
-For full dataset details, feature units, and licensing, see the [main README](../../README.md).
+For full dataset details, feature units, and licensing, see the  [main README](../../README.md)
 
 ## Notebooks
 
@@ -104,7 +104,7 @@ The notebook generates dataset-level, machine-wise, and SNR-wise summaries to su
 
 ## Setup & Usage
 
-1. **Download the dataset:** Download the 96 feature CSV files from [Zenodo (`10.5281/zenodo.21483473`)](https://zenodo.org/records/21483473) or use the lightweight test files in `../../data/sample_data/`.
+1. **Download the dataset:** Download the 96 feature CSV files from [Zenodo (`10.5281/zenodo.21483473`)](https://zenodo.org/records/24686698) or use the lightweight test files in `../../data/sample_data/`.
 
 2. **Install dependencies:**
 
