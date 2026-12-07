@@ -104,7 +104,7 @@ The notebook generates dataset-level, machine-wise, and SNR-wise summaries to su
 
 ## Setup & Usage
 
-1. **Download the dataset:** Download the 96 feature CSV files from [Zenodo (`10.5281/zenodo.21483473`)](https://zenodo.org/records/24686698) or use the lightweight test files in `../../data/sample_data/`.
+1. **Download the dataset:** Download the 96 feature CSV files from [Zenodo (`10.5281/zenodo.24686698`)](https://zenodo.org/records/24686698) or use the lightweight test files in `../../data/sample_data/`.
 
 2. **Install dependencies:**
 
