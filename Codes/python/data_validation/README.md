@@ -4,7 +4,7 @@ Python scripts for validating the MIMII-derived acoustic feature dataset (96 CSV
 
 ## Setup
 
-Download and extract the [dataset](https://doi.org/10.5281/zenodo.21483473). From the script directory, install the dependencies:
+Download and extract the [dataset](https://doi.org/10.5281/zenodo.24686698). From the script directory, install the dependencies:
 
 ```bash
 python -m pip install -r requirements.txt
