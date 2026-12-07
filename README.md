@@ -1,6 +1,6 @@
 # An Open Acoustic Features Benchmark for Industrial Machine Fault Diagnosis
 
-[![Dataset DOI](https://img.shields.io/badge/Zenodo%20Dataset-10.5281%2Fzenodo.21483473-blue)](https://doi.org/10.5281/zenodo.21483473)
+[![Dataset DOI](https://img.shields.io/badge/Zenodo%20Dataset-10.5281%2Fzenodo.24686698-blue)](https://doi.org/10.5281/zenodo.24686698)
 [![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-green.svg)](LICENSE)
 [![Dataset License: CC BY-SA 4.0](https://img.shields.io/badge/Dataset%20License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -8,7 +8,7 @@ This repository contains the MATLAB R2024b processing script (`extract_acoustic_
 
 
 
-* **Derived Dataset (Zenodo):** [https://zenodo.org/records/21483473](https://zenodo.org/records/21483473) (`DOI: 10.5281/zenodo.21483473`)
+* **Derived Dataset (Zenodo):** [https://zenodo.org/records/24686698](https://zenodo.org/records/24686698) (`DOI: 10.5281/zenodo.24686698`)
 * **Source MIMII Audio Dataset (Zenodo):** [https://zenodo.org/records/3384388](https://zenodo.org/records/3384388) (`DOI: 10.5281/zenodo.3384388`)
 
 ---
@@ -62,7 +62,7 @@ An-open-acoustic-features-benchmark-for-industrial-machine-fault-diagnosis_Datas
 The repository includes the notebooks, lightweight sample data, and summary outputs used to verify dataset integrity and reproduce the Technical Validation analyses reported in the manuscript:
 
 - **`codes/python/`**: Jupyter notebooks for missing-value/duplicate verification, Pearson correlation diagnostics, and feature-importance sanity checks (MDI and PFI) across all three noise levels (`-6 dB`, `0 dB`, and `6 dB`), along with environment setup instructions in [`codes/python/README.md`](codes/python/Readme.md).
-- **`data/sample_data/`**: Lightweight sample CSVs for quick testing and demonstration. *(All 96 full feature CSV files are hosted permanently on [Zenodo](https://zenodo.org/records/21483473).)*
+- **`data/sample_data/`**: Lightweight sample CSVs for quick testing and demonstration. *(All 96 full feature CSV files are hosted permanently on [Zenodo](https://zenodo.org/records/24686698).)*
 - **`results/`**: Generated validation plots and summary outputs organized into:
   - `results/Feature_importances_using_permutation/` (PFI results)
   - `results/Top_05_features_importance_using_MDI/` (MDI results)
@@ -128,7 +128,7 @@ head(T)
 
 ### 2. Verify File Integrity (SHA-256 Checksums)
 
-Download `checksums.sha256` from Zenodo (`10.5281/zenodo.21483473`) into the same directory as the CSV files and run:
+Download `checksums.sha256` from Zenodo (`10.5281/zenodo.24686698`) into the same directory as the CSV files and run:
 
 ```bash
 sha256sum -c checksums.sha256
@@ -159,7 +159,7 @@ Each underlying machine recording appears across two filtering variants (**Raw**
 
 If you use this dataset or code, please cite:
 
-> Kiringoda Arachchige, N. M., Loffredo, R., Jaromin, J., Tomasiello, S., & Woźniak, M. (2026). *An open acoustic features benchmark for industrial machine fault diagnosis* [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.21483473
+> Kiringoda Arachchige, N. M., Loffredo, R., Jaromin, J., Tomasiello, S., & Woźniak, M. (2026). *An open acoustic features benchmark for industrial machine fault diagnosis* [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.24686698
 
 ```bibtex
 @misc{KiringodaArachchige2026,
@@ -167,8 +167,8 @@ If you use this dataset or code, please cite:
   title     = {An open acoustic features benchmark for industrial machine fault diagnosis [Dataset]},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.21483473},
-  url       = {[https://doi.org/10.5281/zenodo.21483473](https://doi.org/10.5281/zenodo.21483473)}
+  doi       = {10.5281/zenodo.24686698},
+  url       = {[https://doi.org/10.5281/zenodo.24686698](https://doi.org/10.5281/zenodo.24686698)}
 }
 ```
 
